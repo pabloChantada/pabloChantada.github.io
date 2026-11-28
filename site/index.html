@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pablo Chantada | AI Engineer</title>
+<meta name="description" content="Pablo Chantada, AI Engineer. LLM agents, RAG, machine learning and reinforcement learning, built end to end.">
+<link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top"><span class="seal" aria-hidden="true">PC</span>Pablo Chantada</a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header id="top" class="hero">
+  <div class="hero-text">
+    <p class="mono">AI Engineer | Agents, LLMs, ML, DL, RL and whatever comes next</p>
+    <h1>All kinds of AI.</h1>
+    <p class="lead">LLM agents, RAG, machine learning, reinforcement learning, agent-based simulation. I'm interested in every part of AI, and I like building with the newest tools in the industry.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn" href="https://github.com/pabloChantada">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/pablo-chantada/">LinkedIn</a>
+    </div>
+  </div>
+  <aside class="now" aria-label="Current role">
+    <p class="mono accent">● Now</p>
+    <h2>AI Engineer | Nordex talent programme</h2>
+    <p>First AI profile in Operations at a global wind-turbine manufacturer. Building an app that replaces an email-based request process between departments (10+ users): clearer phases, faster turnaround, a full trace of every action and, for the first time, measurable KPIs.</p>
+  </aside>
+</header>
+
+<section id="work" aria-labelledby="work-title">
+  <h2 id="work-title" class="section-title">Selected work</h2>
+  <div class="grid">
+
+    <article class="card">
+      <div class="media"><video src="img/vaultsearch.mp4" poster="img/vaultsearch-poster.webp" width="1200" height="674" autoplay muted loop playsinline preload="metadata" aria-label="Recording of the real VaultSearch terminal app: typing kanji compounds shows matching notes with the matched words highlighted and a preview of the selected note, then a second search for habits."></video></div>
+      <div class="card-body">
+        <p class="mono">Local RAG | personal knowledge search</p>
+        <h3>VaultSearch</h3>
+        <div class="metric"><strong>~6 ms</strong><span>median search on my 426-note vault (p95 12 ms), so results update on every keystroke</span></div>
+        <p>Local, RAG-style search for Obsidian vaults. Three ways in: a terminal UI with live results and preview, a CLI, and an MCP server so Claude or any MCP client can search and read your notes.</p>
+        <p class="why"><b>Why it's built this way:</b> everything runs locally and the index updates when a note is saved, so search never waits and nothing leaves your machine.</p>
+        <ul class="tags"><li>Python</li><li>MCP</li><li>TUI</li><li>GitHub Actions</li></ul>
+        <div class="links"><a class="btn primary" href="https://github.com/pabloChantada/vault-search">Code</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="media"><video src="img/league.mp4" poster="img/league-poster.webp" width="1200" height="674" autoplay muted loop playsinline preload="metadata" aria-label="Win probability curve of a real ranked match replayed through the model, minute by minute, next to the scoreboard."></video></div>
+      <div class="card-body">
+        <p class="mono">Full-stack ML</p>
+        <h3>League of Legends Live Win Predictor</h3>
+        <div class="metric"><strong>0.84 AUC</strong><span>close to the ceiling for a game this random, after trying LSTMs and LightGBM</span></div>
+        <p>Reads a running match from Riot's Live Client Data API and updates the win probability every minute. Gradient Boosting trained on ~8,000 ranked games, served with FastAPI, with CI, test coverage and Sentry monitoring.</p>
+        <p class="why"><b>Why it's built this way:</b> games are split by match, not by minute, so the model is never tested on a game it saw minutes of during training.</p>
+        <ul class="tags"><li>scikit-learn</li><li>FastAPI</li><li>Docker</li><li>Streamlit</li></ul>
+        <div class="links">
+          <a class="btn primary" href="https://github.com/pabloChantada/LeaguePredictor">Code</a>
+          <a href="https://chantaclown-leaguepredictor.streamlit.app/">Live demo</a> <small>may take ~30 s to wake up</small>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media"><video src="img/minecraft.mp4" poster="img/minecraft-poster.webp" width="1200" height="674" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay clips from the thesis, one after another: the hand-written HTN planner, the imitation-learning agent and the reinforcement-learning agent (PPO), each chopping trees in the same Minecraft world."></video></div>
+      <div class="card-body">
+        <p class="mono">Bachelor's thesis</p>
+        <h3>Autonomous Agents in Minecraft</h3>
+        <div class="metric"><strong>52% vs 12%</strong><span>imitation learning vs the best reinforcement learning agent, 50 episodes each</span></div>
+        <p>Can a learned agent match a hand-written planner in a 3D world, seeing only what a player sees? HTN planning (100%, the ceiling) vs imitation learning (custom CNN-GRU and ConvLSTM, pretrained ViT) vs DQN, PPO and SAC, all in PyTorch.</p>
+        <p class="why"><b>Why it's built this way:</b> every agent is evaluated in the same world, with the same episodes and step limit.</p>
+        <ul class="tags"><li>PyTorch</li><li>RL</li><li>Imitation learning</li><li>Node.js</li></ul>
+        <div class="links"><a class="btn primary" href="https://github.com/pabloChantada/MinecraftAgents">Code</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media"><video src="img/kowloon.mp4" poster="img/kowloon-poster.webp" width="1200" height="674" autoplay muted loop playsinline preload="metadata" aria-label="Animation of the simulated city growing on a 21 by 21 grid, coloured by building type, with dots where criminals are present."></video></div>
+      <div class="card-body">
+        <p class="mono">Agent-based model | emergent behaviour</p>
+        <h3>Kowloon Walled City</h3>
+        <div class="metric"><strong>29 → 441</strong><span>buildings in the baseline run, peaking at ~31,000 people: the city builds and organises itself with no central control</span></div>
+        <p>Simulation of the densely packed Hong Kong enclave. Agents with five roles (residents, illegal workers, criminals, artisans, merchants) follow local rules under scarce resources and weak policing, and districts, criminal groups and demographic cycles emerge on their own. Unity/C# with the ABMU framework.</p>
+        <p class="why"><b>Why it's built this way:</b> the model is documented with the ODD protocol and run under four scenarios (baseline, decay, utopian, dystopian), so emergence is compared, not just shown. The animation is rendered from the simulation's own output.</p>
+        <ul class="tags"><li>Unity</li><li>C#</li><li>Agent-based modelling</li><li>Python</li></ul>
+        <div class="links"><a class="btn primary" href="https://github.com/pabloChantada/MBA">Code</a></div>
+      </div>
+    </article>
+
+  </div>
+
+  <ul class="more" aria-label="More projects">
+    <li><a href="https://github.com/pabloChantada/JobHunterAgent">JobHunterAgent</a><p>Scheduled LLM pipeline that ranks new job listings against a profile and drafts letters for the best matches. LangChain, ChromaDB, n8n, Docker.</p></li>
+    <li><a href="https://github.com/pabloChantada/InterviewGenerator">Interview Generator</a><p>Technical-interview simulator with RAG question generation, answers graded on four NLP metrics, and difficulty that adapts in real time.</p></li>
+    <li><a href="https://github.com/pabloChantada/voicechange">voicechange</a><p>Real-time voice changer for Windows with DSP presets and RVC voice models on GPU.</p></li>
+    <li><a href="https://github.com/pabloChantada/Clipper">Clipper</a><p>Long video to vertical short clips: Whisper transcription, an LLM picks the passages (returning segment indices, never timestamps), word-by-word captions and a crop that follows the speaker.</p></li>
+    <li><a href="https://github.com/pabloChantada/SymbolicRegressionAirfoil">Symbolic Regression</a><p>PySR vs black-box models on airfoil noise, trading accuracy for an explicit, readable equation.</p></li>
+  </ul>
+</section>
+
+<section id="experience" class="split" aria-labelledby="exp-title">
+  <h2 id="exp-title" class="section-title">Experience</h2>
+  <div class="content">
+    <div class="job">
+      <p class="mono">2026 — now</p>
+      <div>
+        <h3>AI Engineer, talent programme <span>| Nordex</span></h3>
+        <p>University talent programme (Universidad de Navarra). First AI profile in Operations: architecture and development of AI applications, presentations to VPs and senior management, and AI training for colleagues. Currently building a request-tracking app that replaces an email-based process between departments (10+ users), with clearly defined phases, a faster process and a full trace of every action. It makes the workload measurable for the first time (request volume, first-time-right rate, changes made without notice) from messy, non-standardised data, merged in Databricks and analysed in Python.</p>
+      </div>
+    </div>
+    <div class="job">
+      <p class="mono">2026</p>
+      <div>
+        <h3>LLM Engineer intern <span>| Diverger</span></h3>
+        <p>Built an interview-preparation chatbot with Gemini, RAG, FastAPI and Redis.</p>
+      </div>
+    </div>
+    <div class="job">
+      <p class="mono">2022 — 2026</p>
+      <div>
+        <h3>BSc in Artificial Intelligence <span>| Universidade da Coruña</span></h3>
+        <p>Thesis on autonomous agents in Minecraft: symbolic planning vs learned agents.</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div><p class="mono accent">AI / ML</p><p>Python | PyTorch | scikit-learn | LangChain | ChromaDB | RAG | MCP | Whisper</p></div>
+      <div><p class="mono accent">Backend / MLOps</p><p>FastAPI | Redis | Docker | GitHub Actions | n8n | Streamlit | uv</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Let's talk about AI.</h2>
+  <p class="lead">Happy to talk about AI engineering roles, or about AI in general.</p>
+  <div class="actions">
+    <a class="btn primary" href="mailto:pablochantadasaborido@gmail.com">pablochantadasaborido@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/pablo-chantada/">LinkedIn</a>
+  </div>
+  <div class="foot mono"><span>© 2026 Pablo Chantada</span></div>
+</footer>
+
+</div>
+<script>
+  // Respect reduced-motion: stop the looping clips.
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("video").forEach(v => { v.removeAttribute("autoplay"); v.pause(); });
+</script>
+</body>
+</html>
